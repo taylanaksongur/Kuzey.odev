@@ -1,0 +1,267 @@
+{
+  "hafta": "2026-11-30",
+  "baslik": "30 Kasım – 4 Aralık",
+  "kaynak": "Rübeyda Adak – 4. Sınıf 30 Kasım-4 Aralık Haftalık Öğretim Takvimi; Nazlı Akpınar – İngilizce Checkpoint 1 bilgilendirmesi; Rübeyda Adak – Türkçe etüt daveti",
+  "gunler": [
+    {
+      "id": "pazar",
+      "ad": "Pazar",
+      "tarih": "2026-11-29",
+      "isler": [
+        {
+          "id": "pa-checkpoint",
+          "tur": "getir",
+          "icin": "Pazartesi",
+          "ders": "İngilizce",
+          "baslik": "Tablet, kulaklık, STOYS (Metodbox) kullanıcı adı ve şifresi",
+          "detay": "Pazartesi İngilizce Checkpoint 1 sınavı var, üçü de mutlaka yanında olmalı."
+        },
+        {
+          "id": "pa-masterfirst",
+          "tur": "getir",
+          "icin": "Pazartesi",
+          "ders": "Master First",
+          "baslik": "Makas, pritt, market broşürü veya besin görselleri, kuru boya",
+          "detay": "Besin grupları etkinliği (4E: Pazartesi 9. ders)."
+        },
+        {
+          "id": "pa-ing-tekrar",
+          "tur": "hatirlat",
+          "ders": "İngilizce",
+          "baslik": "Checkpoint için tekrar yap",
+          "detay": "Cuma gelen çalışma kâğıdı ve Metodbox > Derslerim. Konular: used to / didn't use to, icatlar (wheel, light bulb, robot...)."
+        }
+      ]
+    },
+    {
+      "id": "pazartesi",
+      "ad": "Pazartesi",
+      "tarih": "2026-11-30",
+      "isler": [
+        {
+          "id": "pz-checkpoint",
+          "tur": "hatirlat",
+          "ders": "İngilizce",
+          "baslik": "İngilizce Checkpoint 1 sınavı",
+          "detay": "Kendi ders saatinde, Google Chrome ile STOYS bilgileriyle giriş."
+        },
+        {
+          "id": "pz-etut",
+          "tur": "hatirlat",
+          "ders": "Türkçe",
+          "baslik": "Türkçe etüt – 16.10-16.45",
+          "detay": "Okul çıkışında, katılacağın bildirildi."
+        },
+        {
+          "id": "pz-turkce",
+          "tur": "odev",
+          "ders": "Türkçe",
+          "baslik": "Türkçe ödevi (sınıfta dağıtılan kâğıt)",
+          "foto": true
+        },
+        {
+          "id": "pz-fen",
+          "tur": "odev",
+          "ders": "Fen Bilimleri",
+          "baslik": "Başarıyorum 1 – syf. 55 ve 56",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-okuma",
+          "tur": "okuma",
+          "ders": "Okuma",
+          "baslik": "Okuma Kitabı: Hızlı Okuyan Kurtçuk"
+        }
+      ]
+    },
+    {
+      "id": "sali",
+      "ad": "Salı",
+      "tarih": "2026-12-01",
+      "isler": [
+        {
+          "id": "sa-ing-pb",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Practice Book – syf. 23-24",
+          "foto": true
+        },
+        {
+          "id": "sa-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: The Shoemaker and the Elves, Magic Words"
+        }
+      ]
+    },
+    {
+      "id": "carsamba",
+      "ad": "Çarşamba",
+      "tarih": "2026-12-02",
+      "isler": [
+        {
+          "id": "ca-tablet",
+          "tur": "getir",
+          "icin": "Perşembe",
+          "ders": "Robotik ve Kodlama",
+          "baslik": "Tablet",
+          "detay": "Döngü-karar yapıları pekiştirilecek. (Ders günü takvimde yazmıyor; önceki haftalardaki gibi Perşembe varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "persembe",
+      "ad": "Perşembe",
+      "tarih": "2026-12-03",
+      "isler": [
+        {
+          "id": "pe-mat-pc",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Problem Çözme – syf. 24",
+          "foto": true
+        },
+        {
+          "id": "pe-mat-bas",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Başarıyorum 1 – syf. 69 ve 70",
+          "foto": true
+        },
+        {
+          "id": "pe-sosyal",
+          "tur": "odev",
+          "ders": "Sosyal Bilgiler",
+          "baslik": "Morpa Kampüs – Nerede Yaşıyorum KTT",
+          "detay": "Morpa Kampüs > Dersler > Sosyal Bilgiler > İnsanlar, Yerler ve Çevreler > Nerede Yaşıyorum bölümündeki KTT kısmı.",
+          "foto": true
+        },
+        {
+          "id": "pe-stem",
+          "tur": "getir",
+          "icin": "Cuma",
+          "ders": "STEM",
+          "baslik": "Keşif aracı için geri dönüşüm malzemeleri",
+          "detay": "4E: Cuma 3. ders. Evden seçtiklerin: makas, pritt, koli bandı, çift taraflı bant, küçük karton/ayakkabı kutusu, pet şişe, kapak, pipet, dil çubuğu, bardak, balon, tüylü çubuk, ip, yumurta kutusu, eva, keçe, renkli kâğıt, havlu peçete rulosu..."
+        },
+        {
+          "id": "pe-gorsel",
+          "tur": "getir",
+          "icin": "Cuma",
+          "ders": "Görsel Sanatlar",
+          "baslik": "Pastel boya, siyah karton (A4), makas, yapıştırıcı",
+          "detay": "Konu: Derinlik ve Uzak-Yakın İlişkisi. Çizim kalemi, silgi ve kalemtıraş da gerekli. (Ders günü takvimde yazmıyor; önceki haftalardaki gibi Cuma varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "cuma",
+      "ad": "Cuma",
+      "tarih": "2026-12-04",
+      "bosNot": "Bugün için ödev yok. Hafta boyu işlerini bitirmeye ne dersin?",
+      "isler": []
+    },
+    {
+      "id": "haftasonu",
+      "ad": "Hafta sonu",
+      "tarih": "2026-12-05",
+      "tarihBitis": "2026-12-06",
+      "isler": [
+        {
+          "id": "hs-ev11",
+          "tur": "odev",
+          "ders": "Karma",
+          "baslik": "Ev Çalışması 11",
+          "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-db",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Düşünme Becerileri – syf. 9",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-bas",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Başarıyorum 1 – syf. 79 ve 85",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-ww",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Weekend Worksheet 11",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: Davy Gravy Starts School, The Frog Choir, Exploring Art at the Museum"
+        }
+      ]
+    }
+  ],
+  "haftaBoyu": [
+    {
+      "id": "hb-fen",
+      "tur": "odev",
+      "ders": "Fen Bilimleri",
+      "baslik": "Morpa Kampüs – Dengeli Beslenme",
+      "detay": "4. Sınıf Morpa Kampüs > Dersler > Fen Bilimleri > 2. Ünite Besinlerimiz > Besinler ve Özellikleri > Dengeli Beslenme bölümündeki çalışmalar (hafta boyunca)."
+    },
+    {
+      "id": "hb-almanca",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "KidzWonder HA Nr. 8",
+      "foto": true
+    },
+    {
+      "id": "gk-mat-db",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Düşünme Becerileri – syf. 8 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-mat-pc",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Problem Çözme – syf. 20 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-mat-bas",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Başarıyorum 1 – syf. 65 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-ing-ww",
+      "tur": "odev",
+      "ders": "İngilizce",
+      "baslik": "Weekend Worksheet 10 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-alm4",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "Hausaufgabe Nr. 4 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-alm6",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "KidzWonder HA.6 (geçen haftadan)",
+      "foto": true
+    }
+  ]
+}
