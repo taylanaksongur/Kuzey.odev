@@ -33,8 +33,7 @@
       "zaman": "2026-12-02T18:16:43.472Z"
     },
     "pe-mat-pc": {
-      "tamam": true,
-      "zaman": "2026-12-02T18:16:44.927Z"
+      "tamam": false
     },
     "pe-mat-bas": {
       "tamam": false
@@ -87,5 +86,5 @@
       "zaman": "2026-12-03T15:20:10.518Z"
     }
   },
-  "guncelleme": "2026-12-03T15:20:11.140Z"
+  "guncelleme": "2026-12-03T15:20:13.600Z"
 }
