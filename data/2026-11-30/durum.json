@@ -41,7 +41,8 @@
       "zaman": "2026-12-03T15:20:16.463Z"
     },
     "pe-sosyal": {
-      "tamam": false
+      "tamam": true,
+      "zaman": "2026-12-03T16:28:37.405Z"
     },
     "gk-mat-bas": {
       "tamam": true,
@@ -92,5 +93,5 @@
       "zaman": "2026-12-03T15:20:23.464Z"
     }
   },
-  "guncelleme": "2026-12-03T16:28:35.885Z"
+  "guncelleme": "2026-12-03T16:28:38.012Z"
 }
