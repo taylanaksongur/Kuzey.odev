@@ -1,0 +1,226 @@
+{
+  "hafta": "2026-12-07",
+  "baslik": "7 – 11 Aralık",
+  "kaynak": "Rübeyda Adak – 4. Sınıf 7-11 Aralık Haftalık Öğretim Takvimi; Rübeyda Adak – Türkçe Genel Tekrar Çalışması; Esra Bakay – Fen etüdü; Suzan Uytan – Sosyal Bilgiler çalışması",
+  "gunler": [
+    {
+      "id": "pazar",
+      "ad": "Pazar",
+      "tarih": "2026-12-06",
+      "isler": [
+        {
+          "id": "pa-turkce-tekrar",
+          "tur": "getir",
+          "icin": "Pazartesi",
+          "ders": "Türkçe",
+          "baslik": "Türkçe Tekrar Çalışması 1 (veli imzalı)",
+          "detay": "Çantanda. Annen/baban kontrol edip imzalayacak, Pazartesi öğretmene teslim."
+        }
+      ]
+    },
+    {
+      "id": "pazartesi",
+      "ad": "Pazartesi",
+      "tarih": "2026-12-07",
+      "isler": [
+        {
+          "id": "pz-turkce",
+          "tur": "odev",
+          "ders": "Türkçe",
+          "baslik": "Başarıyorum 1 – syf. 119",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-fen",
+          "tur": "odev",
+          "ders": "Fen Bilimleri",
+          "baslik": "Fen ödevi (sınıfta dağıtılan kâğıt)",
+          "foto": true
+        },
+        {
+          "id": "pz-okuma",
+          "tur": "okuma",
+          "ders": "Okuma",
+          "baslik": "Okuma Kitabı: Hızlı Okuyan Kurtçuk"
+        }
+      ]
+    },
+    {
+      "id": "sali",
+      "ad": "Salı",
+      "tarih": "2026-12-08",
+      "isler": [
+        {
+          "id": "sa-etut",
+          "tur": "hatirlat",
+          "ders": "Fen Bilimleri",
+          "baslik": "Fen etüdü – 16.15-16.45",
+          "detay": "Besinlerimiz ünitesi. Etüt sonrası servis yok, seni alacaklar."
+        },
+        {
+          "id": "sa-ing-pb",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Practice Book – syf. 26-27",
+          "foto": true
+        },
+        {
+          "id": "sa-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: Flying with the Cranes, The Food Festival"
+        }
+      ]
+    },
+    {
+      "id": "carsamba",
+      "ad": "Çarşamba",
+      "tarih": "2026-12-09",
+      "isler": [
+        {
+          "id": "ca-tablet",
+          "tur": "getir",
+          "icin": "Perşembe",
+          "ders": "Robotik ve Kodlama",
+          "baslik": "Tablet",
+          "detay": "(Ders günü takvimde yazmıyor; önceki haftalardaki gibi Perşembe varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "persembe",
+      "ad": "Perşembe",
+      "tarih": "2026-12-10",
+      "isler": [
+        {
+          "id": "pe-mat-pc",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Problem Çözme – syf. 21",
+          "foto": true
+        },
+        {
+          "id": "pe-mat-bas",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Başarıyorum 1 – syf. 97 ve 98",
+          "foto": true
+        },
+        {
+          "id": "pe-mat-za",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Zihinsel Aktivite – syf. 29",
+          "foto": true
+        },
+        {
+          "id": "pe-sosyal",
+          "tur": "odev",
+          "ders": "Sosyal Bilgiler",
+          "baslik": "Morpa Kampüs – Haydi, Kroki Çizelim",
+          "detay": "Morpa Kampüs > Dersler > Sosyal Bilgiler > İnsanlar, Yerler ve Çevreler > Haydi, Kroki Çizelim bölümündeki Çalışmalar kısmı.",
+          "foto": true
+        },
+        {
+          "id": "pe-stem",
+          "tur": "getir",
+          "icin": "Cuma",
+          "ders": "STEM",
+          "baslik": "Keşif aracın ve geri dönüşüm malzemeleri",
+          "detay": "4E: Cuma 3. ders. Tasarıma devam ediliyor; eksik malzemelerini (kutu, pet şişe, pipet, bant, pritt, makas...) getir."
+        },
+        {
+          "id": "pe-gorsel",
+          "tur": "getir",
+          "icin": "Cuma",
+          "ders": "Görsel Sanatlar",
+          "baslik": "Pastel boya, siyah karton (A4), makas, yapıştırıcı",
+          "detay": "Konu: Derinlik ve Uzak-Yakın İlişkisi. Çizim kalemi, silgi ve kalemtıraş da gerekli. (Ders günü takvimde yazmıyor; önceki haftalardaki gibi Cuma varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "cuma",
+      "ad": "Cuma",
+      "tarih": "2026-12-11",
+      "isler": [
+        {
+          "id": "cu-mat-tekrar",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Matematik Tekrar Çalışması 3",
+          "detay": "En geç bugün tamamlanmış olmalı.",
+          "foto": true
+        }
+      ]
+    },
+    {
+      "id": "haftasonu",
+      "ad": "Hafta sonu",
+      "tarih": "2026-12-12",
+      "tarihBitis": "2026-12-13",
+      "isler": [
+        {
+          "id": "hs-ev12",
+          "tur": "odev",
+          "ders": "Karma",
+          "baslik": "Ev Çalışması 12",
+          "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-db",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Düşünme Becerileri – syf. 10 ve 11",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-ww",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Weekend Worksheet 12",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: The Good Old Days, Look at This, Fantastic Fun Festival"
+        },
+        {
+          "id": "hs-alm",
+          "tur": "odev",
+          "ders": "Almanca",
+          "baslik": "Hausaufgabe Nr. 5",
+          "foto": true
+        }
+      ]
+    }
+  ],
+  "haftaBoyu": [
+    {
+      "id": "hb-fen",
+      "tur": "odev",
+      "ders": "Fen Bilimleri",
+      "baslik": "Morpa Kampüs – Kuvvetin Hareket Kazandırma ve Şekil Değiştirme Etkisi",
+      "detay": "Morpa Kampüs > Fen Bilimleri > Kuvvetin Cisimler Üzerindeki Etkileri > Kuvvetin Hareket Kazandırma ve Şekil Değiştirme Etkisi > Konu Anlatımları (hafta boyunca)."
+    },
+    {
+      "id": "hb-almanca",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "KidzWonder HA.9",
+      "foto": true
+    },
+    {
+      "id": "hb-sosyal",
+      "tur": "odev",
+      "ders": "Sosyal Bilgiler",
+      "baslik": "Sosyal Bilgiler soru çalışması (Millî Mücadele)",
+      "detay": "Suzan Öğretmen Cuma günü kâğıt olarak dağıttı; tekrar için çöz.",
+      "foto": true
+    }
+  ]
+}
