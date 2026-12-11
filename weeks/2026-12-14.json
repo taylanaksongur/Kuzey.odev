@@ -174,7 +174,7 @@
           "tur": "okuma",
           "ders": "İngilizce",
           "baslik": "Highlights: The Good Old Days, Look at This, Fantastic Fun Festival",
-          "detay": "Takvimde geçen haftanın hafta sonu okumalarıyla aynı yazıyor; okuduysan tekrar."
+          "detay": "Takvimde geçen haftanın hafta sonu okumalarıyla aynı yazıyor."
         }
       ]
     }
@@ -261,24 +261,11 @@
       "foto": true
     },
     {
-      "id": "gk-hs-ing-hl",
-      "tur": "okuma",
-      "ders": "İngilizce",
-      "baslik": "Highlights: The Good Old Days, Look at This, Fantastic Fun Festival (geçen haftadan)"
-    },
-    {
       "id": "gk-hs-alm",
       "tur": "odev",
       "ders": "Almanca",
       "baslik": "Hausaufgabe Nr. 5 (geçen haftadan)",
       "foto": true
-    },
-    {
-      "id": "gk-hb-fen",
-      "tur": "odev",
-      "ders": "Fen Bilimleri",
-      "baslik": "Morpa Kampüs – Kuvvetin Hareket Kazandırma ve Şekil Değiştirme Etkisi (geçen haftadan)",
-      "detay": "Morpa Kampüs > Fen Bilimleri > Kuvvetin Cisimler Üzerindeki Etkileri > Kuvvetin Hareket Kazandırma ve Şekil Değiştirme Etkisi > Konu Anlatımları (hafta boyunca)."
     },
     {
       "id": "gk-hb-almanca",
