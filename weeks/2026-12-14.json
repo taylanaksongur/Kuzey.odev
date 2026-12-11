@@ -1,0 +1,299 @@
+{
+  "hafta": "2026-12-14",
+  "baslik": "14 – 18 Aralık",
+  "kaynak": "Rübeyda Adak – 4. Sınıf 14-18 Aralık Haftalık Öğretim Takvimi",
+  "gunler": [
+    {
+      "id": "pazar",
+      "ad": "Pazar",
+      "tarih": "2026-12-13",
+      "bosNot": "Yarın okul var. Çantanı hazırla!",
+      "isler": []
+    },
+    {
+      "id": "pazartesi",
+      "ad": "Pazartesi",
+      "tarih": "2026-12-14",
+      "isler": [
+        {
+          "id": "pz-turkce",
+          "tur": "odev",
+          "ders": "Türkçe",
+          "baslik": "Başarıyorum 1 – syf. 130",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-fen",
+          "tur": "odev",
+          "ders": "Fen Bilimleri",
+          "baslik": "Başarıyorum 1 – syf. 67 ve 68",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-okuma",
+          "tur": "okuma",
+          "ders": "Okuma",
+          "baslik": "Okuma Kitabı: Kovuk"
+        }
+      ]
+    },
+    {
+      "id": "sali",
+      "ad": "Salı",
+      "tarih": "2026-12-15",
+      "isler": [
+        {
+          "id": "sa-ing-pb",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Practice Book – syf. 28-29",
+          "foto": true
+        },
+        {
+          "id": "sa-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: Sharing Books, The Curious Frog and the Milk Pail"
+        }
+      ]
+    },
+    {
+      "id": "carsamba",
+      "ad": "Çarşamba",
+      "tarih": "2026-12-16",
+      "isler": [
+        {
+          "id": "ca-tablet",
+          "tur": "getir",
+          "icin": "Perşembe",
+          "ders": "Robotik ve Kodlama",
+          "baslik": "Tablet",
+          "detay": "Hour of Code etkinlikleri. (Ders günü takvimde yazmıyor; önceki haftalardaki gibi Perşembe varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "persembe",
+      "ad": "Perşembe",
+      "tarih": "2026-12-17",
+      "isler": [
+        {
+          "id": "pe-mat-pc",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Problem Çözme – syf. 25 ve 34",
+          "foto": true
+        },
+        {
+          "id": "pe-mat-bas",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Başarıyorum 1 – syf. 101",
+          "foto": true
+        },
+        {
+          "id": "pe-sosyal",
+          "tur": "odev",
+          "ders": "Sosyal Bilgiler",
+          "baslik": "Morpa Kampüs – Doğal ve Beşerî Unsurlar",
+          "detay": "Morpa Kampüs > Dersler > Sosyal Bilgiler > İnsanlar, Yerler ve Çevreler > Doğal ve Beşerî Unsurlar bölümündeki Çalışmalar.",
+          "foto": true
+        },
+        {
+          "id": "pe-stem",
+          "tur": "getir",
+          "icin": "Cuma",
+          "ders": "STEM",
+          "baslik": "Keşif aracın ve eksik malzemeler",
+          "detay": "Tasarıma devam, bitiren gruplar sunuma hazırlanacak (4E dersi geçen haftalarda Cuma 3. saatti)."
+        },
+        {
+          "id": "pe-gorsel",
+          "tur": "getir",
+          "icin": "Cuma",
+          "ders": "Görsel Sanatlar",
+          "baslik": "Pastel boya, siyah karton (A4), makas, yapıştırıcı",
+          "detay": "Çizim kalemi, silgi ve kalemtıraş da gerekli. (Ders günü takvimde yazmıyor; önceki haftalardaki gibi Cuma varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "cuma",
+      "ad": "Cuma",
+      "tarih": "2026-12-18",
+      "isler": [
+        {
+          "id": "cu-mat-tekrar",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Matematik Tekrar Çalışması 4",
+          "detay": "En geç bugün tamamlanmış olmalı.",
+          "foto": true
+        }
+      ]
+    },
+    {
+      "id": "haftasonu",
+      "ad": "Hafta sonu",
+      "tarih": "2026-12-19",
+      "tarihBitis": "2026-12-20",
+      "isler": [
+        {
+          "id": "hs-ev13",
+          "tur": "odev",
+          "ders": "Karma",
+          "baslik": "Ev Çalışması 13",
+          "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-db",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Düşünme Becerileri – syf. 12",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-bas",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Başarıyorum 1 – syf. 106, 107 ve 108",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-ww",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Weekend Worksheet 13",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: The Good Old Days, Look at This, Fantastic Fun Festival",
+          "detay": "Takvimde geçen haftanın hafta sonu okumalarıyla aynı yazıyor; okuduysan tekrar."
+        }
+      ]
+    }
+  ],
+  "haftaBoyu": [
+    {
+      "id": "hb-fen",
+      "tur": "odev",
+      "ders": "Fen Bilimleri",
+      "baslik": "Morpa Kampüs – Kuvvetin Hareket Kazandırma ve Şekil Değiştirme Etkisi",
+      "detay": "Konu Anlatımları bölümü hafta boyunca tamamlanır."
+    },
+    {
+      "id": "hb-almanca",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "KidzWonder HA.10",
+      "foto": true
+    },
+    {
+      "id": "gk-sa-ing-pb",
+      "tur": "odev",
+      "ders": "İngilizce",
+      "baslik": "Practice Book – syf. 26-27 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-pe-mat-pc",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Problem Çözme – syf. 21 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-pe-mat-bas",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Başarıyorum 1 – syf. 97 ve 98 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-pe-mat-za",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Zihinsel Aktivite – syf. 29 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-pe-sosyal",
+      "tur": "odev",
+      "ders": "Sosyal Bilgiler",
+      "baslik": "Morpa Kampüs – Haydi, Kroki Çizelim (geçen haftadan)",
+      "detay": "Morpa Kampüs > Dersler > Sosyal Bilgiler > İnsanlar, Yerler ve Çevreler > Haydi, Kroki Çizelim bölümündeki Çalışmalar kısmı.",
+      "foto": true
+    },
+    {
+      "id": "gk-cu-mat-tekrar",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Matematik Tekrar Çalışması 3 (geçen haftadan)",
+      "detay": "En geç bugün tamamlanmış olmalı.",
+      "foto": true
+    },
+    {
+      "id": "gk-hs-ev12",
+      "tur": "odev",
+      "ders": "Karma",
+      "baslik": "Ev Çalışması 12 (geçen haftadan)",
+      "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler",
+      "foto": true
+    },
+    {
+      "id": "gk-hs-mat-db",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Düşünme Becerileri – syf. 10 ve 11 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-hs-ing-ww",
+      "tur": "odev",
+      "ders": "İngilizce",
+      "baslik": "Weekend Worksheet 12 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-hs-ing-hl",
+      "tur": "okuma",
+      "ders": "İngilizce",
+      "baslik": "Highlights: The Good Old Days, Look at This, Fantastic Fun Festival (geçen haftadan)"
+    },
+    {
+      "id": "gk-hs-alm",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "Hausaufgabe Nr. 5 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-hb-fen",
+      "tur": "odev",
+      "ders": "Fen Bilimleri",
+      "baslik": "Morpa Kampüs – Kuvvetin Hareket Kazandırma ve Şekil Değiştirme Etkisi (geçen haftadan)",
+      "detay": "Morpa Kampüs > Fen Bilimleri > Kuvvetin Cisimler Üzerindeki Etkileri > Kuvvetin Hareket Kazandırma ve Şekil Değiştirme Etkisi > Konu Anlatımları (hafta boyunca)."
+    },
+    {
+      "id": "gk-hb-almanca",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "KidzWonder HA.9 (geçen haftadan)",
+      "foto": true
+    },
+    {
+      "id": "gk-hb-sosyal",
+      "tur": "odev",
+      "ders": "Sosyal Bilgiler",
+      "baslik": "Sosyal Bilgiler soru çalışması (Millî Mücadele) (geçen haftadan)",
+      "detay": "Suzan Öğretmen Cuma günü kâğıt olarak dağıttı; tekrar için çöz.",
+      "foto": true
+    }
+  ]
+}
