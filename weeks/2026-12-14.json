@@ -1,7 +1,7 @@
 {
   "hafta": "2026-12-14",
   "baslik": "14 – 18 Aralık",
-  "kaynak": "Rübeyda Adak – 4. Sınıf 14-18 Aralık Haftalık Öğretim Takvimi",
+  "kaynak": "Rübeyda Adak – 4. Sınıf 14-18 Aralık Haftalık Öğretim Takvimi; Rübeyda Adak – Türkçe Etüt Daveti; Suzan Uytan – Sosyal Bilgiler çalışması (11 Aralık); Esra Bakay – Fen Tekrar Çalışmaları 6; Esra Ersal – Matematik hafta sonu ödevi notu; Aile takvimi",
   "gunler": [
     {
       "id": "pazar",
@@ -36,6 +36,13 @@
           "tur": "okuma",
           "ders": "Okuma",
           "baslik": "Okuma Kitabı: Kovuk"
+        },
+        {
+          "id": "pz-etut",
+          "tur": "hatirlat",
+          "ders": "Türkçe",
+          "baslik": "Türkçe etüdü – 16.10-16.45",
+          "detay": "Okul çıkışı Rübeyda Öğretmen'in etüdü; annen katılacağını bildirdi."
         }
       ]
     },
@@ -131,6 +138,13 @@
           "baslik": "Matematik Tekrar Çalışması 4",
           "detay": "En geç bugün tamamlanmış olmalı.",
           "foto": true
+        },
+        {
+          "id": "cu-veli-seminer",
+          "tur": "hatirlat",
+          "ders": "Okul",
+          "baslik": "Annen/baban için: online veli semineri – 20.00",
+          "detay": "\"Dijital Dünyada Güvenli Rehberlik: Ebeveynlerin Rolü\" (Rehberlik servisi). Bağlantı e-postada."
         }
       ]
     },
@@ -192,6 +206,14 @@
       "tur": "odev",
       "ders": "Almanca",
       "baslik": "KidzWonder HA.10",
+      "foto": true
+    },
+    {
+      "id": "hb-sosyal2",
+      "tur": "odev",
+      "ders": "Sosyal Bilgiler",
+      "baslik": "Sosyal Bilgiler çalışması (Kurtuluş Savaşı, kronoloji)",
+      "detay": "Suzan Öğretmen 11 Aralık Cuma kâğıt olarak dağıttı; tekrar için çöz.",
       "foto": true
     },
     {
@@ -280,6 +302,22 @@
       "ders": "Sosyal Bilgiler",
       "baslik": "Sosyal Bilgiler soru çalışması (Millî Mücadele) (geçen haftadan)",
       "detay": "Suzan Öğretmen Cuma günü kâğıt olarak dağıttı; tekrar için çöz.",
+      "foto": true
+    },
+    {
+      "id": "gk-fen-tekrar6",
+      "tur": "odev",
+      "ders": "Fen Bilimleri",
+      "baslik": "Fen Bilimleri Tekrar Çalışmaları 6 (geçen haftadan)",
+      "detay": "Esra Öğretmen 7 Aralık'ta ev çalışması olarak dağıttı; bitmediyse tamamla.",
+      "foto": true
+    },
+    {
+      "id": "gk-mat-eksik",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Hafta sonu ödevinin eksikleri (geçen haftadan)",
+      "detay": "Sayfada \"Tamamlayalım\" yazan kısımları tamamla (Esra Öğretmen'in 7 Aralık notu).",
       "foto": true
     }
   ]
