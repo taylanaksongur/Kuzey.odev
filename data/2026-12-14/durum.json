@@ -33,7 +33,8 @@
       "zaman": "2026-12-14T15:51:50.085Z"
     },
     "sa-ing-hl": {
-      "tamam": false
+      "tamam": true,
+      "zaman": "2026-12-17T15:17:05.031Z"
     },
     "gk-mat-eksik": {
       "tamam": true,
@@ -112,5 +113,5 @@
       "zaman": "2026-12-15T15:57:51.707Z"
     }
   },
-  "guncelleme": "2026-12-15T15:57:56.034Z"
+  "guncelleme": "2026-12-17T15:17:05.542Z"
 }
