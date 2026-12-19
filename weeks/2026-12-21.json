@@ -1,0 +1,224 @@
+{
+  "hafta": "2026-12-21",
+  "baslik": "21 – 25 Aralık",
+  "kaynak": "Rübeyda Adak – 4. Sınıf 21-25 Aralık Haftalık Öğretim Takvimi; Esra Ersal – Salı Matematik etüdü (18 Aralık); Esra Ersal – Matematik Tekrar Çalışması 4 teslim edilmedi notu (18 Aralık); Suzan Uytan – Sosyal Bilgiler Çalışması 2 (18 Aralık); Aile takvimi",
+  "gunler": [
+    {
+      "id": "pazar",
+      "ad": "Pazar",
+      "tarih": "2026-12-20",
+      "bosNot": "Yarın okul var. Çantanı hazırla!",
+      "isler": [
+        {
+          "id": "pa-etut-onay",
+          "tur": "hatirlat",
+          "ders": "Matematik",
+          "baslik": "Annen/baban için: Salı Matematik etüdü onayı – bugün 17.00'ye kadar",
+          "detay": "Esra Öğretmen'in e-postasına öğrencinin adı-soyadı-sınıfı ile yanıt verilecek."
+        }
+      ]
+    },
+    {
+      "id": "pazartesi",
+      "ad": "Pazartesi",
+      "tarih": "2026-12-21",
+      "isler": [
+        {
+          "id": "pz-turkce",
+          "tur": "odev",
+          "ders": "Türkçe",
+          "baslik": "Başarıyorum 1 – syf. 139-140",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-fen",
+          "tur": "odev",
+          "ders": "Fen Bilimleri",
+          "baslik": "Başarıyorum 1 – syf. 69 ve 70",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-okuma",
+          "tur": "okuma",
+          "ders": "Okuma",
+          "baslik": "Okuma Kitabı: Kovuk"
+        }
+      ]
+    },
+    {
+      "id": "sali",
+      "ad": "Salı",
+      "tarih": "2026-12-22",
+      "isler": [
+        {
+          "id": "sa-ing-pb",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Practice Book – syf. 31-32",
+          "foto": true
+        },
+        {
+          "id": "sa-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: How Cars Have Changed!, Which Shoes to Choose?"
+        },
+        {
+          "id": "sa-etut",
+          "tur": "hatirlat",
+          "ders": "Matematik",
+          "baslik": "Matematik etüdü – 16.10-16.45",
+          "detay": "Okul çıkışı Esra Öğretmen'in etüdü. Etüt sonrası servis yok, seni alacaklar."
+        }
+      ]
+    },
+    {
+      "id": "carsamba",
+      "ad": "Çarşamba",
+      "tarih": "2026-12-23",
+      "isler": [
+        {
+          "id": "ca-tablet",
+          "tur": "getir",
+          "icin": "Perşembe",
+          "ders": "Robotik ve Kodlama",
+          "baslik": "Tablet (şarjlı)",
+          "detay": "LEGO SPIKE Essential ile model tasarlayıp kodlayacaksınız. (Ders günü takvimde yazmıyor; standart programdaki gibi Perşembe varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "persembe",
+      "ad": "Perşembe",
+      "tarih": "2026-12-24",
+      "isler": [
+        {
+          "id": "pe-mat-pc",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Problem Çözme – syf. 26, 29 ve 35",
+          "foto": true
+        },
+        {
+          "id": "pe-mat-za",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Zihinsel Aktivite – syf. 35",
+          "foto": true
+        },
+        {
+          "id": "pe-sosyal",
+          "tur": "odev",
+          "ders": "Sosyal Bilgiler",
+          "baslik": "Yardımcı Eğitim Materyali 1 – syf. 87 ve 88",
+          "foto": true
+        },
+        {
+          "id": "pe-gorsel",
+          "tur": "getir",
+          "icin": "Cuma",
+          "ders": "Görsel Sanatlar",
+          "baslik": "Kuru boya kalem, çizim kalemi, silgi, kalemtıraş",
+          "detay": "Konu: Kontur, Çizgi Değerleri ve Renk. (Ders günü takvimde yazmıyor; standart programdaki gibi Cuma varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "cuma",
+      "ad": "Cuma",
+      "tarih": "2026-12-25",
+      "isler": []
+    },
+    {
+      "id": "haftasonu",
+      "ad": "Hafta sonu",
+      "tarih": "2026-12-26",
+      "tarihBitis": "2026-12-27",
+      "isler": [
+        {
+          "id": "hs-ev14",
+          "tur": "odev",
+          "ders": "Karma",
+          "baslik": "Ev Çalışması 14",
+          "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-db",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Düşünme Becerileri – syf. 13 ve 14",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-za",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Zihinsel Aktivite – syf. 31",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-ww",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Weekend Worksheet 14",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: How Would You Feel?, Mr. Fox Surprise, Make a Kite, Space Stations"
+        },
+        {
+          "id": "hs-alm",
+          "tur": "odev",
+          "ders": "Almanca",
+          "baslik": "Hausaufgabe Nr. 6",
+          "foto": true
+        }
+      ]
+    }
+  ],
+  "haftaBoyu": [
+    {
+      "id": "hb-fen",
+      "tur": "odev",
+      "ders": "Fen Bilimleri",
+      "baslik": "Morpa Kampüs – Mıknatıs ve Kutupları",
+      "detay": "Fen Bilimleri > Kuvvetin Etkileri > Mıknatısların Uyguladığı Kuvvet > Mıknatıs ve Kutupları bölümü hafta boyunca tamamlanır."
+    },
+    {
+      "id": "hb-almanca",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "KidzWonder HA.11",
+      "foto": true
+    },
+    {
+      "id": "hb-sosyal",
+      "tur": "odev",
+      "ders": "Sosyal Bilgiler",
+      "baslik": "Sosyal Bilgiler Çalışması 2 (doğal ve beşerî unsurlar, kronoloji, kroki)",
+      "detay": "Suzan Öğretmen 18 Aralık'ta kâğıt olarak dağıttı; tekrar için çöz.",
+      "foto": true
+    },
+    {
+      "id": "gk-cu-mat-tekrar",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Matematik Tekrar Çalışması 4 (geçen haftadan)",
+      "detay": "Cuma teslim edilmesi gerekiyordu; Esra Öğretmen teslim edilmediğini bildirdi. Tamamlayıp hemen götür.",
+      "foto": true
+    },
+    {
+      "id": "gk-pe-mat-pc",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Problem Çözme – syf. 25 ve 34 (geçen haftadan)",
+      "foto": true
+    }
+  ]
+}
