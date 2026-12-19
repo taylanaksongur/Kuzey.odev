@@ -1,7 +1,8 @@
 {
   "isler": {
     "hs-mat-db": {
-      "tamam": false
+      "tamam": true,
+      "zaman": "2026-12-19T16:06:59.643Z"
     },
     "hs-mat-bas": {
       "tamam": false
@@ -127,5 +128,5 @@
       "zaman": "2026-12-17T15:26:07.382Z"
     }
   },
-  "guncelleme": "2026-12-19T16:05:46.146Z"
+  "guncelleme": "2026-12-19T16:07:00.269Z"
 }
