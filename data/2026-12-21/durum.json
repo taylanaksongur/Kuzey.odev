@@ -1,8 +1,9 @@
 {
   "isler": {
     "pa-etut-onay": {
-      "tamam": false
+      "tamam": true,
+      "zaman": "2026-12-21T15:48:54.923Z"
     }
   },
-  "guncelleme": "2026-12-21T15:48:54.911Z"
+  "guncelleme": "2026-12-21T15:48:56.882Z"
 }
