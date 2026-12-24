@@ -57,7 +57,8 @@
       "zaman": "2026-12-24T16:44:51.893Z"
     },
     "pe-gorsel": {
-      "tamam": false
+      "tamam": true,
+      "zaman": "2026-12-24T18:26:39.996Z"
     },
     "pe-sosyal": {
       "tamam": true,
@@ -68,5 +69,5 @@
       "zaman": "2026-12-24T18:26:06.924Z"
     }
   },
-  "guncelleme": "2026-12-24T18:26:38.414Z"
+  "guncelleme": "2026-12-24T18:26:40.072Z"
 }
