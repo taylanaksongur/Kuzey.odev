@@ -1,0 +1,226 @@
+{
+  "hafta": "2026-12-28",
+  "baslik": "28 Aralık – 1 Ocak",
+  "kaynak": "Rübeyda Adak – 4. Sınıf 28 Aralık-1 Ocak Haftalık Öğretim Takvimi; 1 Ocak yılbaşı tatili",
+  "gunler": [
+    {
+      "id": "pazar",
+      "ad": "Pazar",
+      "tarih": "2026-12-27",
+      "bosNot": "Yarın okul var. Çantanı hazırla!",
+      "isler": []
+    },
+    {
+      "id": "pazartesi",
+      "ad": "Pazartesi",
+      "tarih": "2026-12-28",
+      "isler": [
+        {
+          "id": "pz-turkce",
+          "tur": "odev",
+          "ders": "Türkçe",
+          "baslik": "Başarıyorum 1 – syf. 148",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-fen",
+          "tur": "odev",
+          "ders": "Fen Bilimleri",
+          "baslik": "Başarıyorum 1 – syf. 83, 84, 85 ve 86 (Test 1)",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-okuma",
+          "tur": "okuma",
+          "ders": "Okuma",
+          "baslik": "Okuma Kitabı: Kovuk"
+        }
+      ]
+    },
+    {
+      "id": "sali",
+      "ad": "Salı",
+      "tarih": "2026-12-29",
+      "isler": [
+        {
+          "id": "sa-ing-pb",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Practice Book – syf. 33-34",
+          "foto": true
+        },
+        {
+          "id": "sa-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: How Do You Grow, Surprising Uses for Plants"
+        }
+      ]
+    },
+    {
+      "id": "carsamba",
+      "ad": "Çarşamba",
+      "tarih": "2026-12-30",
+      "isler": [
+        {
+          "id": "ca-ders",
+          "tur": "hatirlat",
+          "ders": "Okul",
+          "baslik": "Bugün Master First ve STEM yok",
+          "detay": "Yılbaşı tatili nedeniyle yapılmayacak."
+        },
+        {
+          "id": "ca-tablet",
+          "tur": "getir",
+          "icin": "Perşembe",
+          "ders": "Robotik ve Kodlama",
+          "baslik": "Tablet (şarjlı)",
+          "detay": "Konu: makine öğrenmesi. (Ders günü takvimde yazmıyor; standart programdaki gibi Perşembe varsayıldı.)"
+        }
+      ]
+    },
+    {
+      "id": "persembe",
+      "ad": "Perşembe",
+      "tarih": "2026-12-31",
+      "isler": [
+        {
+          "id": "pe-mat-pc",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Problem Çözme – syf. 27, 36 ve 45",
+          "foto": true
+        },
+        {
+          "id": "pe-sosyal",
+          "tur": "odev",
+          "ders": "Sosyal Bilgiler",
+          "baslik": "Yardımcı Eğitim Materyali 1 – syf. 93, 94 ve 95",
+          "foto": true
+        }
+      ]
+    },
+    {
+      "id": "cuma",
+      "ad": "Cuma",
+      "tarih": "2027-01-01",
+      "bosNot": "Yılbaşı tatili – okul yok. İyi yıllar! 🎉",
+      "isler": []
+    },
+    {
+      "id": "haftasonu",
+      "ad": "Hafta sonu",
+      "tarih": "2027-01-02",
+      "tarihBitis": "2027-01-03",
+      "isler": [
+        {
+          "id": "hs-ev15",
+          "tur": "odev",
+          "ders": "Karma",
+          "baslik": "Ev Çalışması 15",
+          "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-db",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Düşünme Becerileri – syf. 15",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-bas",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Başarıyorum 1 – syf. 91, 92 ve 93",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-ww",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Weekend Worksheet 15",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: Mandy from Mars, Bats Under the Bridge, Electricity Made Simple"
+        }
+      ]
+    }
+  ],
+  "haftaBoyu": [
+    {
+      "id": "hb-fen",
+      "tur": "odev",
+      "ders": "Fen Bilimleri",
+      "baslik": "Morpa Kampüs – Mıknatıs ve Kutupları",
+      "detay": "Fen Bilimleri > Kuvvetin Etkileri > Mıknatısların Uyguladığı Kuvvet > Mıknatıs ve Kutupları bölümü hafta boyunca tamamlanır."
+    },
+    {
+      "id": "hb-almanca",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "KidzWonder HA.12",
+      "foto": true
+    },
+    {
+      "id": "hb-jukit",
+      "tur": "okuma",
+      "ders": "Okuma",
+      "baslik": "Jukit kitapları",
+      "detay": "Bir Ağaç Boyu Zaman, Selin'in Zaman Çizelgesi, Zamanı Durduran E-Posta, Sahne Işığı, Koridordaki Renkler, Bana Göre Bir Şey, Gündüz Düşleri"
+    },
+    {
+      "id": "gk-hs-ev14",
+      "tur": "odev",
+      "ders": "Karma",
+      "baslik": "Ev Çalışması 14 (geçen haftadan)",
+      "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler · Geçen haftada işaretlenmemiş; yaptıysan sadece işaretle.",
+      "foto": true
+    },
+    {
+      "id": "gk-hs-mat-db",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Düşünme Becerileri – syf. 13 ve 14 (geçen haftadan)",
+      "foto": true,
+      "detay": "Geçen haftada işaretlenmemiş; yaptıysan sadece işaretle."
+    },
+    {
+      "id": "gk-hs-mat-za",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Zihinsel Aktivite – syf. 31 (geçen haftadan)",
+      "foto": true,
+      "detay": "Geçen haftada işaretlenmemiş; yaptıysan sadece işaretle."
+    },
+    {
+      "id": "gk-hs-ing-ww",
+      "tur": "odev",
+      "ders": "İngilizce",
+      "baslik": "Weekend Worksheet 14 (geçen haftadan)",
+      "foto": true,
+      "detay": "Geçen haftada işaretlenmemiş; yaptıysan sadece işaretle."
+    },
+    {
+      "id": "gk-hs-ing-hl",
+      "tur": "okuma",
+      "ders": "İngilizce",
+      "baslik": "Highlights: How Would You Feel?, Mr. Fox Surprise, Make a Kite, Space Stations (geçen haftadan)",
+      "detay": "Geçen haftada işaretlenmemiş; yaptıysan sadece işaretle."
+    },
+    {
+      "id": "gk-hs-alm",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "Hausaufgabe Nr. 6 (geçen haftadan)",
+      "foto": true,
+      "detay": "Geçen haftada işaretlenmemiş; yaptıysan sadece işaretle."
+    }
+  ]
+}
