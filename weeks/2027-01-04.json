@@ -1,0 +1,242 @@
+{
+  "hafta": "2027-01-04",
+  "baslik": "4 – 8 Ocak",
+  "kaynak": "Rübeyda Adak – 4. Sınıf 4-8 Ocak Haftalık Öğretim Takvimi; Aile takvimi",
+  "gunler": [
+    {
+      "id": "pazar",
+      "ad": "Pazar",
+      "tarih": "2027-01-03",
+      "isler": [
+        {
+          "id": "pa-mat-kitap",
+          "tur": "getir",
+          "icin": "Pazartesi",
+          "ders": "Matematik",
+          "baslik": "Matematik Başarıyorum 2 kitabı",
+          "detay": "Bu haftadan itibaren getirilecek."
+        },
+        {
+          "id": "gk-hs-ev15",
+          "tur": "odev",
+          "ders": "Karma",
+          "baslik": "Ev Çalışması 15 (hafta sonu ödevi)",
+          "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler · 2–3 Ocak hafta sonunun ödevi; yaptıysan sadece işaretle.",
+          "foto": true
+        },
+        {
+          "id": "gk-hs-mat-db",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Düşünme Becerileri – syf. 15 (hafta sonu ödevi)",
+          "foto": true,
+          "detay": "2–3 Ocak hafta sonunun ödevi; yaptıysan sadece işaretle."
+        },
+        {
+          "id": "gk-hs-mat-bas",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Başarıyorum 1 – syf. 91, 92 ve 93 (hafta sonu ödevi)",
+          "foto": true,
+          "detay": "2–3 Ocak hafta sonunun ödevi; yaptıysan sadece işaretle."
+        },
+        {
+          "id": "gk-hs-ing-ww",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Weekend Worksheet 15 (hafta sonu ödevi)",
+          "foto": true,
+          "detay": "2–3 Ocak hafta sonunun ödevi; yaptıysan sadece işaretle."
+        },
+        {
+          "id": "gk-hs-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: Mandy from Mars, Bats Under the Bridge, Electricity Made Simple (hafta sonu ödevi)",
+          "detay": "2–3 Ocak hafta sonunun ödevi; yaptıysan sadece işaretle."
+        }
+      ]
+    },
+    {
+      "id": "pazartesi",
+      "ad": "Pazartesi",
+      "tarih": "2027-01-04",
+      "isler": [
+        {
+          "id": "pz-turkce",
+          "tur": "odev",
+          "ders": "Türkçe",
+          "baslik": "Başarıyorum 1 – syf. 156-158",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-fen",
+          "tur": "odev",
+          "ders": "Fen Bilimleri",
+          "baslik": "Başarıyorum 1 – syf. 87, 88, 89, 90, 91 ve 92 (Test 2)",
+          "detay": "Yardımcı Eğitim Materyali 1",
+          "foto": true
+        },
+        {
+          "id": "pz-okuma",
+          "tur": "okuma",
+          "ders": "Okuma",
+          "baslik": "Okuma Kitabı: Kovuk"
+        }
+      ]
+    },
+    {
+      "id": "sali",
+      "ad": "Salı",
+      "tarih": "2027-01-05",
+      "isler": [
+        {
+          "id": "sa-ing-pb",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Practice Book – syf. 36-37",
+          "foto": true
+        },
+        {
+          "id": "sa-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: Clothes Around the World, Something Different"
+        }
+      ]
+    },
+    {
+      "id": "carsamba",
+      "ad": "Çarşamba",
+      "tarih": "2027-01-06",
+      "isler": [
+        {
+          "id": "ca-tablet",
+          "tur": "getir",
+          "icin": "Perşembe",
+          "ders": "Kodlama ve Robotik",
+          "baslik": "Tablet (şarjlı)",
+          "detay": "Konu: makine öğrenmesi."
+        }
+      ]
+    },
+    {
+      "id": "persembe",
+      "ad": "Perşembe",
+      "tarih": "2027-01-07",
+      "isler": [
+        {
+          "id": "pe-mat-pc",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Problem Çözme – syf. 30, 37 ve 46",
+          "foto": true
+        },
+        {
+          "id": "pe-sosyal",
+          "tur": "odev",
+          "ders": "Sosyal Bilgiler",
+          "baslik": "Yardımcı Eğitim Materyali 1 – syf. 102, 103, 104 ve 105",
+          "foto": true
+        },
+        {
+          "id": "pe-gorsel",
+          "tur": "getir",
+          "icin": "Cuma",
+          "ders": "Görsel Sanatlar",
+          "baslik": "Kuru renkli kalem boya, çizim kalemi, silgi, kalemtıraş",
+          "detay": "Konu: Kontur, Çizgi Değerleri ve Renk."
+        }
+      ]
+    },
+    {
+      "id": "cuma",
+      "ad": "Cuma",
+      "tarih": "2027-01-08",
+      "bosNot": "Bugün teslim: Matematik Tekrar Çalışması 5 (aşağıda, Hafta boyunca).",
+      "isler": []
+    },
+    {
+      "id": "haftasonu",
+      "ad": "Hafta sonu",
+      "tarih": "2027-01-09",
+      "tarihBitis": "2027-01-10",
+      "isler": [
+        {
+          "id": "hs-ev16",
+          "tur": "odev",
+          "ders": "Karma",
+          "baslik": "Ev Çalışması 16",
+          "detay": "Türkçe, Fen, Matematik, Sosyal Bilgiler",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-db",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Düşünme Becerileri – syf. 16 ve 17",
+          "foto": true
+        },
+        {
+          "id": "hs-mat-za",
+          "tur": "odev",
+          "ders": "Matematik",
+          "baslik": "Zihinsel Aktivite – syf. 37",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-ww",
+          "tur": "odev",
+          "ders": "İngilizce",
+          "baslik": "Weekend Worksheet 16",
+          "foto": true
+        },
+        {
+          "id": "hs-ing-hl",
+          "tur": "okuma",
+          "ders": "İngilizce",
+          "baslik": "Highlights: Building Log Houses, Freddy's Superpower, Electricity Made Simple"
+        },
+        {
+          "id": "hs-alm",
+          "tur": "odev",
+          "ders": "Almanca",
+          "baslik": "Hausaufgabe Nr. 7",
+          "foto": true
+        }
+      ]
+    }
+  ],
+  "haftaBoyu": [
+    {
+      "id": "hb-mat-tekrar",
+      "tur": "odev",
+      "ders": "Matematik",
+      "baslik": "Tekrar Çalışması 5",
+      "detay": "Cuma (8 Ocak) gününe kadar tamamlanacak.",
+      "foto": true
+    },
+    {
+      "id": "hb-fen",
+      "tur": "odev",
+      "ders": "Fen Bilimleri",
+      "baslik": "Morpa Kampüs – Maddeyi Niteleyen Özellikler",
+      "detay": "Fen Bilimleri > Maddenin Özellikleri > Maddeyi Niteleyen Özellikler bölümü hafta boyunca tamamlanır."
+    },
+    {
+      "id": "hb-almanca",
+      "tur": "odev",
+      "ders": "Almanca",
+      "baslik": "KidzWonder HA.13",
+      "foto": true
+    },
+    {
+      "id": "hb-jukit",
+      "tur": "okuma",
+      "ders": "Okuma",
+      "baslik": "Jukit kitapları",
+      "detay": "Yaprakların Konuştuğu Gece, Aile Ağacı, Tuhaf Bir Ev, Ailemin Peşine Düştüm, Bir Seyyah Doğuyor, Eyvah Bayram Yolunda Kaldık, Büyükbabamın Torbasındaki Oyunlar"
+    }
+  ]
+}
